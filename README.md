@@ -1,32 +1,17 @@
-# React + TypeScript + Vite
+# Reshma Weld — production recovery inventory
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+This isolated archive branch is **not a deployable website**. Do not merge it into the production branch.
 
-Currently, two official plugins are available:
+Recorded on 13 December 2026 from the verified READY Vercel production deployment. The inventory contains 190 source-file paths and their Vercel file digests. It documents which source versions were deployed, but does not contain those file bytes, a regenerated package lockfile, or a complete copy of the catalogue media.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Recovery
 
-## React Compiler
+Use the authenticated Vercel project deployment history to inspect or redeploy the recorded production deployment. Verify the target and asset integrity before assigning production domains. The previous GitHub branches are older and must not be used as a substitute for current production source.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Outstanding
 
-## Expanding the Oxlint configuration
+- Export the complete Vercel source with binary assets and verify against the inventory before committing it to a suitable private repository.
+- Retain the original supplier catalogue and permanent copies of all generated image assets in an approved private location.
+- The generated branded outdoor hero remains an undeployed integration package.
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
-
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+No source bytes, credentials, supplier document URL, or customer data are included in this archive.

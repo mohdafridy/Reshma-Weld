@@ -1,0 +1,771 @@
+{
+  "schema": "rwtc-vercel-source-inventory-v1",
+  "date": "2026-12-13",
+  "deploymentId": "dpl_EPqACkXsEG7QBR51WBVRHJ6ndQF5",
+  "productionUrl": "https://reshmaweld.vercel.app",
+  "state": "READY",
+  "fileCount": 190,
+  "scope": "File paths and Vercel source digests only; not an independent source backup.",
+  "files": [
+    {
+      "path": ".oxlintrc.json",
+      "vercelFileDigest": "218bed7b7b4e8e662666005658442363febe5510"
+    },
+    {
+      "path": "index.html",
+      "vercelFileDigest": "b1b1b773c5ae0545b1e1d9458ddecb4492c56885"
+    },
+    {
+      "path": "package-lock.json",
+      "vercelFileDigest": "ab9c9167d170daa24ac70183da0b820b086a1fa8"
+    },
+    {
+      "path": "package.json",
+      "vercelFileDigest": "653eb09de25d20eae7e7a78d35d76ad300644de7"
+    },
+    {
+      "path": "public/apple-touch-icon.png",
+      "vercelFileDigest": "78cc1cbc18279afab2b54706ef0da35e64e3a11f"
+    },
+    {
+      "path": "public/clients/acc-limited.png",
+      "vercelFileDigest": "0c6e1a16c581057d8c79fadf4cb3f4b4b0852ab5"
+    },
+    {
+      "path": "public/clients/bharati-shipyard.png",
+      "vercelFileDigest": "5bfef560131f5daaa663dea5e1624bf2dce55d00"
+    },
+    {
+      "path": "public/clients/blue-star.png",
+      "vercelFileDigest": "72f0fddc38c69c9c746d4f1d8538d15a33c3574a"
+    },
+    {
+      "path": "public/clients/jindal-steel.png",
+      "vercelFileDigest": "7c624ee1fc9dacecd1bc1bec66f88e804d2fc699"
+    },
+    {
+      "path": "public/clients/kpcl.png",
+      "vercelFileDigest": "2ab4a86fc63cf6f1ae8b5eb405c186363fd09dc4"
+    },
+    {
+      "path": "public/clients/lt-construction.png",
+      "vercelFileDigest": "9cab5c8fd43b87377489772f4c7189c9368b9d15"
+    },
+    {
+      "path": "public/clients/mega-engineering.png",
+      "vercelFileDigest": "5b07f642f9c401a9823e93c1d7b1193483cdae5b"
+    },
+    {
+      "path": "public/clients/mrpl.png",
+      "vercelFileDigest": "168e2e6dfc551a0d27973fb46618902f89ff0f6d"
+    },
+    {
+      "path": "public/clients/mspl-baldota.png",
+      "vercelFileDigest": "11bbe1613bfb9bcfea436123f04eb324f5951539"
+    },
+    {
+      "path": "public/clients/ncc-limited.png",
+      "vercelFileDigest": "d6eb38b398950560087c87fcde194e598fdd6ffe"
+    },
+    {
+      "path": "public/clients/ompl.png",
+      "vercelFileDigest": "b4ab819853054c8525ce9709ab30091f9808bbfc"
+    },
+    {
+      "path": "public/clients/shapoorji-pallonji.png",
+      "vercelFileDigest": "45d5439607306e50d387c4f88ab2c901f67c1119"
+    },
+    {
+      "path": "public/clients/tebma-shipyards.png",
+      "vercelFileDigest": "020ecee1554b085135cef2d4678fe405e6689fa1"
+    },
+    {
+      "path": "public/clients/toyota-kirloskar-motor.png",
+      "vercelFileDigest": "c56349f01a839b021dfcf282ada5e5f14ee50639"
+    },
+    {
+      "path": "public/editorial/mig-workshop.webp",
+      "vercelFileDigest": "350e25ea3ad32038947134ed51c10d6e9e8a374e"
+    },
+    {
+      "path": "public/editorial/rental-staging.webp",
+      "vercelFileDigest": "c970eea8754d5be674acfa88e32cd1c4ee6bf2ce"
+    },
+    {
+      "path": "public/editorial/repair-bench.webp",
+      "vercelFileDigest": "ea58e0656bb5defaf43b7c2bbb5420087c8816ed"
+    },
+    {
+      "path": "public/favicon.png",
+      "vercelFileDigest": "85eebacb99b373bc5a114a18ec9320feb3ab5885"
+    },
+    {
+      "path": "public/licenses/barlow-condensed.txt",
+      "vercelFileDigest": "0d9dec35547cd50c667fa647038e797fc8efede7"
+    },
+    {
+      "path": "public/licenses/source-sans-3.txt",
+      "vercelFileDigest": "56a8a07d0b23932a3584969fb8f95cc3d9976a94"
+    },
+    {
+      "path": "public/og-image.png",
+      "vercelFileDigest": "5f9c03a682ed1bfc264fce8a7c93fe43e5ec4df7"
+    },
+    {
+      "path": "public/products-ai/air-plasma-cutting-machines.webp",
+      "vercelFileDigest": "592bf4baa61dd6b6c260eb543b7803ca064c65c0"
+    },
+    {
+      "path": "public/products-ai/aluminium-tig-ac-dc.webp",
+      "vercelFileDigest": "7a7a4a71af8a29c33cddbedff83517293151d6c0"
+    },
+    {
+      "path": "public/products-ai/arc-tig-welding-machines.webp",
+      "vercelFileDigest": "42a4db8d969c594d2659eecbf8e9ce7548cae1c1"
+    },
+    {
+      "path": "public/products-ai/arc-welding-200-300-400a.webp",
+      "vercelFileDigest": "3ab934654d4423824370f7c9606c538678d3926b"
+    },
+    {
+      "path": "public/products-ai/arc-welding-accessories.webp",
+      "vercelFileDigest": "3f593809f412f79bd865387bf4e7accea6d35f98"
+    },
+    {
+      "path": "public/products-ai/chipping-hammers.webp",
+      "vercelFileDigest": "8f517565da6eed74dd74d4601360b54fed48c456"
+    },
+    {
+      "path": "public/products-ai/cnc-beveling-cutting-machines.webp",
+      "vercelFileDigest": "442039a027a5e641d4b70b9cb041cfb352f0e7c2"
+    },
+    {
+      "path": "public/products-ai/co2-mig-welding-machines.webp",
+      "vercelFileDigest": "cf5944557845e3e3a6867b063d1f1d0a3f310a15"
+    },
+    {
+      "path": "public/products-ai/compressors.webp",
+      "vercelFileDigest": "0bfa289012aef1617f5f32736695c36d788420a6"
+    },
+    {
+      "path": "public/products-ai/cut-off-machines.webp",
+      "vercelFileDigest": "b97c05628b08a19d5527227bb69bc9df90dc811f"
+    },
+    {
+      "path": "public/products-ai/cutting-blades.webp",
+      "vercelFileDigest": "c25cb7d40be26b16b59e7b28467bc68b15709db4"
+    },
+    {
+      "path": "public/products-ai/cutting-torches.webp",
+      "vercelFileDigest": "fb3aa31a92301d4e3d948ede5613ebdc17eed900"
+    },
+    {
+      "path": "public/products-ai/drill-bits.webp",
+      "vercelFileDigest": "55b811ba17a5068c77f9ff91fe6a49a3076271ba"
+    },
+    {
+      "path": "public/products-ai/filler-materials.webp",
+      "vercelFileDigest": "19e85e1499e08fa8f4678bc985d65fe372432047"
+    },
+    {
+      "path": "public/products-ai/gas-pipes-hoses.webp",
+      "vercelFileDigest": "5a63bc3022672dffa9f96dc9ae9f298f749ca5d7"
+    },
+    {
+      "path": "public/products-ai/gas-regulators.webp",
+      "vercelFileDigest": "9f6783b494127c70453d389e95ed41edcf5df9b2"
+    },
+    {
+      "path": "public/products-ai/gas-welding-torches.webp",
+      "vercelFileDigest": "a61ac7b0e1d67dcf97e36eef877316b959509bc0"
+    },
+    {
+      "path": "public/products-ai/grinding-machines.webp",
+      "vercelFileDigest": "007eda2468ff600f32943a4aad108b16baa81406"
+    },
+    {
+      "path": "public/products-ai/hammer-drill-machines.webp",
+      "vercelFileDigest": "be5d3fad6638a18c33603a511c3135da58ef2af3"
+    },
+    {
+      "path": "public/products-ai/hdpe-pipe-jointing-machines.webp",
+      "vercelFileDigest": "b7e3f3b8fbdb402e7a9110efda4bc151ab8f55d7"
+    },
+    {
+      "path": "public/products-ai/inverter-welding-machines.webp",
+      "vercelFileDigest": "0ffb0010a59abdb13c185fb72ab35876ba04cd6f"
+    },
+    {
+      "path": "public/products-ai/laser-welding-machines.webp",
+      "vercelFileDigest": "a8374c73708e482bbc578c2e11fd5b0b117c5e84"
+    },
+    {
+      "path": "public/products-ai/lpg-gas-regulators.webp",
+      "vercelFileDigest": "1766601a78c75d66553f813a894c2c186432147d"
+    },
+    {
+      "path": "public/products-ai/magnetic-drill-machines.webp",
+      "vercelFileDigest": "a90fbfa8db8b13967aa0aece83ebb796945f7c79"
+    },
+    {
+      "path": "public/products-ai/mig-welding-consumables.webp",
+      "vercelFileDigest": "2657809a9114d7f6541613865006ec0cc972b53a"
+    },
+    {
+      "path": "public/products-ai/mig-welding-torches.webp",
+      "vercelFileDigest": "06df18f8cdb3aec28aab6e14c68408d1d199e341"
+    },
+    {
+      "path": "public/products-ai/mig-welding-trolleys.webp",
+      "vercelFileDigest": "4b79d6b6a43a8ed5a91e396b2441f344b47874f8"
+    },
+    {
+      "path": "public/products-ai/mma-welding-machines.webp",
+      "vercelFileDigest": "1c119acd95749ca07bcf3e2e7bd12613e9025b48"
+    },
+    {
+      "path": "public/products-ai/plasma-cutting-with-compressor.webp",
+      "vercelFileDigest": "42dd8976fc5b60c87c66035566c880b7ffcd73d9"
+    },
+    {
+      "path": "public/products-ai/portable-inverter-welding-machines.webp",
+      "vercelFileDigest": "93d1bf2efb5642e4eb3ae19b26ae68d38427ed13"
+    },
+    {
+      "path": "public/products-ai/pug-cutting-machines.webp",
+      "vercelFileDigest": "50c3f952cfc311b0391e5668f023ba3f6b9ae1f6"
+    },
+    {
+      "path": "public/products-ai/safety-gloves.webp",
+      "vercelFileDigest": "b16006f813a1956f1dec9821434a7919ec396a51"
+    },
+    {
+      "path": "public/products-ai/safety-helmets.webp",
+      "vercelFileDigest": "37064eba6b042620490232d675ed184904e11684"
+    },
+    {
+      "path": "public/products-ai/safety-shoes.webp",
+      "vercelFileDigest": "4dfa8155ed28742b62904439800ba769477b817f"
+    },
+    {
+      "path": "public/products-ai/saw-machines.webp",
+      "vercelFileDigest": "8eb7beb04f7c12b4b61ff8e5592968f26fad116e"
+    },
+    {
+      "path": "public/products-ai/screwdrivers.webp",
+      "vercelFileDigest": "72db0dd4f7cc52b51515dc156fa966285726b7a3"
+    },
+    {
+      "path": "public/products-ai/spot-welding-machines.webp",
+      "vercelFileDigest": "f238e42412edcdfc6fb3586486f291d8b0e659b2"
+    },
+    {
+      "path": "public/products-ai/stainless-steel-wire.webp",
+      "vercelFileDigest": "03fdc1f84b10cc58f13c68b14a601007f0ce6439"
+    },
+    {
+      "path": "public/products-ai/stud-welding-machines.webp",
+      "vercelFileDigest": "018534be521ba211aba9369d8a69d405e66d08cb"
+    },
+    {
+      "path": "public/products-ai/tig-welding-consumables.webp",
+      "vercelFileDigest": "5d37d09ed92274c0c10fb8c622ac4975bcf86189"
+    },
+    {
+      "path": "public/products-ai/tig-welding-machines.webp",
+      "vercelFileDigest": "1aba482bc8d88ad47e95be52a222392b38d33909"
+    },
+    {
+      "path": "public/products-ai/tig-welding-wire.webp",
+      "vercelFileDigest": "79da7fb03921b71ca01b737526f9602d7a8d0055"
+    },
+    {
+      "path": "public/products-ai/tungsten-rods.webp",
+      "vercelFileDigest": "98c7a2eafc89db9059b74df3724113731a9c5577"
+    },
+    {
+      "path": "public/products-ai/welding-cables.webp",
+      "vercelFileDigest": "9f310e79108e31c9997039411daeb91bbfc6e153"
+    },
+    {
+      "path": "public/products-ai/welding-electrodes.webp",
+      "vercelFileDigest": "b9c97ee7c39aa46eea8059462f990cdf319e4574"
+    },
+    {
+      "path": "public/products-ai/welding-generators.webp",
+      "vercelFileDigest": "6d47780be4f7ccf48d5274e506c55d42ff6366b4"
+    },
+    {
+      "path": "public/products-ai/welding-goggles.webp",
+      "vercelFileDigest": "3084f5e542026832efe2916cb20b36360342729d"
+    },
+    {
+      "path": "public/products-ai/welding-rectifiers.webp",
+      "vercelFileDigest": "287aea329534e282009a32491c0f8c47bde0d377"
+    },
+    {
+      "path": "public/products-ai/welding-rods.webp",
+      "vercelFileDigest": "4838b29ec98524dc01acbd3ee80a39dcf64c234c"
+    },
+    {
+      "path": "public/products-ai/welding-shields-accessory.webp",
+      "vercelFileDigest": "af34ad612ca1c6961a1946b48b38c7cdca6b0576"
+    },
+    {
+      "path": "public/products-ai/welding-shields-safety.webp",
+      "vercelFileDigest": "a22073ccfa395246c51a5e4f1734ad09c1830eae"
+    },
+    {
+      "path": "public/products-ai/welding-torches.webp",
+      "vercelFileDigest": "d471df6ed31d01e9bc15bb1d7c900e0ef40c45e4"
+    },
+    {
+      "path": "public/products-ai/welding-wires.webp",
+      "vercelFileDigest": "ba506e2ab340afa8d1e8be9c8255b3fc8e7202a0"
+    },
+    {
+      "path": "public/robots.txt",
+      "vercelFileDigest": "fc826f195d593aafbeccc1c3f901684b0a2b6909"
+    },
+    {
+      "path": "public/sitemap.xml",
+      "vercelFileDigest": "05bd3224cf11da91bb6afa3ffc534c7b799714b3"
+    },
+    {
+      "path": "scripts/catalogue-recovery.mjs",
+      "vercelFileDigest": "e94e37f6ee681cdbb91c233fb187980ab306a702"
+    },
+    {
+      "path": "scripts/dependency-audit.mjs",
+      "vercelFileDigest": "47791bba8fd7696122b89aa5c78c7abf19b45ec5"
+    },
+    {
+      "path": "scripts/import-supplier.mjs",
+      "vercelFileDigest": "137a2c262123ee1000e85a67c9a2d9e72d340092"
+    },
+    {
+      "path": "scripts/launch-polish.mjs",
+      "vercelFileDigest": "e7e6d5ec6041c20f1e66cbd17c2fb206854e355a"
+    },
+    {
+      "path": "scripts/prepare-catalogue.mjs",
+      "vercelFileDigest": "91aefa98f504276ec59081ca76b1276c70c8f545"
+    },
+    {
+      "path": "scripts/quality-audit.mjs",
+      "vercelFileDigest": "b74739a02585bf80d3324bfec43c40779b45e667"
+    },
+    {
+      "path": "scripts/retouch-aligned.mjs",
+      "vercelFileDigest": "35d0b434e0838aa048bc1135b18866ad57998420"
+    },
+    {
+      "path": "scripts/retouch-supplier.mjs",
+      "vercelFileDigest": "73d05bf6947cc1bf61b508f1cec3007abbc20487"
+    },
+    {
+      "path": "scripts/verify-catalogue.mjs",
+      "vercelFileDigest": "3c4eb58a9977fca7302ff57740e0a7c7616fd027"
+    },
+    {
+      "path": "src/App.tsx",
+      "vercelFileDigest": "1a4c54a5642c49a6ae817c9f7fc0008f6429d7c4"
+    },
+    {
+      "path": "src/assets/brand/logo-full.png",
+      "vercelFileDigest": "2887e68c091869aa3e51d27360cd85b00c1b8f7a"
+    },
+    {
+      "path": "src/assets/brand/logo-mark.png",
+      "vercelFileDigest": "953cda08c096841a49395ce7e48340adc36f6c38"
+    },
+    {
+      "path": "src/buyer-journey.css",
+      "vercelFileDigest": "b8372b827ae770fe1588d44f51ad9553bec7435f"
+    },
+    {
+      "path": "src/catalogue-refinement.css",
+      "vercelFileDigest": "ea2e1ca15955b90383a1b0c5e0cbe0a51d11a76f"
+    },
+    {
+      "path": "src/components/AppErrorBoundary.tsx",
+      "vercelFileDigest": "de60548516e4a60820c5571f2de4135308f30eef"
+    },
+    {
+      "path": "src/components/Seo.tsx",
+      "vercelFileDigest": "206b62ba48dbd28451d409e45a11fbabd9048861"
+    },
+    {
+      "path": "src/components/contact/ContactForm.tsx",
+      "vercelFileDigest": "268a6ced845920e111706076add18916fb534ad1"
+    },
+    {
+      "path": "src/components/home/BuyerJourney.tsx",
+      "vercelFileDigest": "15f8e93a12c28f333f6b0f7ff3fb6a892ecc83a9"
+    },
+    {
+      "path": "src/components/home/ClientLogos.tsx",
+      "vercelFileDigest": "d93418ee67b6069f9f15c4c2ffcbaf44716c0c92"
+    },
+    {
+      "path": "src/components/home/ExpertFAQ.tsx",
+      "vercelFileDigest": "9a9a16a72adeef1ab62cb68cf2ba7fd831fd0cf1"
+    },
+    {
+      "path": "src/components/home/FrequentlyRequested.tsx",
+      "vercelFileDigest": "fa9508d73b9899d4de717ca20465118e587d851b"
+    },
+    {
+      "path": "src/components/home/Hero.tsx",
+      "vercelFileDigest": "8475fcdda97b22b665149ca6996f5a64530e8705"
+    },
+    {
+      "path": "src/components/home/ProcessGuide.tsx",
+      "vercelFileDigest": "8da3811ce6216e1ea34d1072f3be1aab2c7b8ad2"
+    },
+    {
+      "path": "src/components/home/ProductCategoryGrid.tsx",
+      "vercelFileDigest": "84aabdcc28d684d770aa757b2a4deab87f409db1"
+    },
+    {
+      "path": "src/components/home/SalesRentalService.tsx",
+      "vercelFileDigest": "249fc85ac587cc68a5c0223decad518d9c07f0ae"
+    },
+    {
+      "path": "src/components/home/TechnicalDesk.tsx",
+      "vercelFileDigest": "5bd7593cb3d488aec0352965640396e77a502889"
+    },
+    {
+      "path": "src/components/home/TrustStats.tsx",
+      "vercelFileDigest": "85ce9519143f4d293fb7b303c06718737278d862"
+    },
+    {
+      "path": "src/components/layout/Footer.tsx",
+      "vercelFileDigest": "14c079702f033c41d89f5ce76f443278e5e018f6"
+    },
+    {
+      "path": "src/components/layout/Layout.tsx",
+      "vercelFileDigest": "24637f052da6b0b3cb7e3034f56459f575c16bda"
+    },
+    {
+      "path": "src/components/layout/Logo.tsx",
+      "vercelFileDigest": "bf8de97be6156dc74df443d09016fa7f4340d638"
+    },
+    {
+      "path": "src/components/layout/MobileMenu.tsx",
+      "vercelFileDigest": "311a284c19c4d56dd61a46b31bb8ac2701215626"
+    },
+    {
+      "path": "src/components/layout/MotionSystem.tsx",
+      "vercelFileDigest": "f5598aecc5836dae08ea22e995754dfca1180711"
+    },
+    {
+      "path": "src/components/layout/Navbar.tsx",
+      "vercelFileDigest": "a660e4eb35e026ff7d2da8e9d9819ff5e52d3c47"
+    },
+    {
+      "path": "src/components/layout/PageProgress.tsx",
+      "vercelFileDigest": "0cecc14aba7f341ba2668dde2c169afb6601a37d"
+    },
+    {
+      "path": "src/components/layout/QuickContact.tsx",
+      "vercelFileDigest": "932fddd450551b189c86eb94499c0e89f980eac5"
+    },
+    {
+      "path": "src/components/layout/ScrollToTop.tsx",
+      "vercelFileDigest": "2d3438ec2a1e6487c4f68d1a7cd239ba02589a14"
+    },
+    {
+      "path": "src/components/products/CompleteSetup.tsx",
+      "vercelFileDigest": "26bea16fde0db80f545b38b4c49b560f01582813"
+    },
+    {
+      "path": "src/components/products/EquipmentPhoto.tsx",
+      "vercelFileDigest": "a01c26746f05af9dfe16342f13221ce64701ac77"
+    },
+    {
+      "path": "src/components/products/ProductCard.tsx",
+      "vercelFileDigest": "270d2effe6f7ca4d1678691947918bcfb10ca096"
+    },
+    {
+      "path": "src/components/products/ProductFilter.tsx",
+      "vercelFileDigest": "0620bfc23434676cece055490578be001c8dd008"
+    },
+    {
+      "path": "src/components/products/ProductGallery.tsx",
+      "vercelFileDigest": "57696d3bf3138c8580fad071c04f40af1f172b74"
+    },
+    {
+      "path": "src/components/products/SupplierCatalogue.tsx",
+      "vercelFileDigest": "5b2ff0543eeeae2ee5b6d70da1a6043d17b1d202"
+    },
+    {
+      "path": "src/components/products/SupplierCatalogueSource.tsx",
+      "vercelFileDigest": "2faa890b126fd97edc440e1344838948dc2cd8dd"
+    },
+    {
+      "path": "src/components/quote/QuoteDock.tsx",
+      "vercelFileDigest": "935d34de2bff2d3a4ba895cade6b05bb3460076c"
+    },
+    {
+      "path": "src/components/rental/RentalPlanner.tsx",
+      "vercelFileDigest": "aa6b5e91ddf502724cce40d2e760d9b64c3e99c4"
+    },
+    {
+      "path": "src/components/shared/CTASection.tsx",
+      "vercelFileDigest": "b6af5a3872a342477102a193fd0c753343c172fc"
+    },
+    {
+      "path": "src/components/ui/Badge.tsx",
+      "vercelFileDigest": "b9c92e8acca252ad0a8434f1283ffcb43214e882"
+    },
+    {
+      "path": "src/components/ui/Button.tsx",
+      "vercelFileDigest": "e9e3cc7f4fd41a0a5c43cc568e87e226a19e5290"
+    },
+    {
+      "path": "src/components/ui/Container.tsx",
+      "vercelFileDigest": "ba5ebcb3fa90ea8c957fb00e7bedfd82810b5f5c"
+    },
+    {
+      "path": "src/components/ui/PageHero.tsx",
+      "vercelFileDigest": "ec49f79aeb2c1b4e2501df100b3af89a44e6fc49"
+    },
+    {
+      "path": "src/components/ui/Reveal.tsx",
+      "vercelFileDigest": "5176aaefc5988730de666ca772b697a214eec79d"
+    },
+    {
+      "path": "src/components/ui/SectionHeading.tsx",
+      "vercelFileDigest": "46cbb568df9bb54469947ba29e6d3e7a9777c7e5"
+    },
+    {
+      "path": "src/components/ui/WhatsAppIcon.tsx",
+      "vercelFileDigest": "baba2bbc2eb75d6c925190427a97c77d160f97d6"
+    },
+    {
+      "path": "src/config/site-base.ts",
+      "vercelFileDigest": "ba2b66a8abcd8fab35cf7c8c25779efffa9c7f86"
+    },
+    {
+      "path": "src/config/site.ts",
+      "vercelFileDigest": "cb70e44377e58614ec19a4c75493b71816615dde"
+    },
+    {
+      "path": "src/context/QuoteContext.tsx",
+      "vercelFileDigest": "4b7ba9e51f37335611e2966acc02607ecce11d69"
+    },
+    {
+      "path": "src/data/applications.ts",
+      "vercelFileDigest": "81509920a428831f13c65ad847cd7996468be50a"
+    },
+    {
+      "path": "src/data/catalogueView.ts",
+      "vercelFileDigest": "b2c4e57ae1cbd5b17a5ec4cdc978b0f529758d72"
+    },
+    {
+      "path": "src/data/categories.ts",
+      "vercelFileDigest": "d0ccb1e5360b0607aadf372e68b4e25fd7684c16"
+    },
+    {
+      "path": "src/data/clients.ts",
+      "vercelFileDigest": "a2a59ec557f167490193e02fcffc71db645c56e0"
+    },
+    {
+      "path": "src/data/industries.ts",
+      "vercelFileDigest": "e203a4bafc073f9b654a86cd2d0ec43fd35c5028"
+    },
+    {
+      "path": "src/data/nav.ts",
+      "vercelFileDigest": "808f0e29740201e941f0b3375f470422e4ad7cd0"
+    },
+    {
+      "path": "src/data/packages.ts",
+      "vercelFileDigest": "7db2fcdfa18928edd6bdc259ff1d2f074ec7ade5"
+    },
+    {
+      "path": "src/data/productPhotoFraming.ts",
+      "vercelFileDigest": "a5de5a4678b0da74a745b662f889d8966034d943"
+    },
+    {
+      "path": "src/data/products-base.ts",
+      "vercelFileDigest": "9addf454a1c858ec3cc62fec82546e4efeb6bc64"
+    },
+    {
+      "path": "src/data/products.ts",
+      "vercelFileDigest": "c54343b00911f96266aa5cf0bee68b6c52958df1"
+    },
+    {
+      "path": "src/data/quality.ts",
+      "vercelFileDigest": "1412e7ee3dd08893ec3465d68d506ab9b8b402ef"
+    },
+    {
+      "path": "src/data/resources.ts",
+      "vercelFileDigest": "cf18ce012727313db2b8e47872c901ee99029446"
+    },
+    {
+      "path": "src/data/services.ts",
+      "vercelFileDigest": "2f7229325ae6dbccd1c7642107ab8bd24cb4f78b"
+    },
+    {
+      "path": "src/data/setup.ts",
+      "vercelFileDigest": "fd1c961e214f32f572768159641c8e5e7eae2f19"
+    },
+    {
+      "path": "src/data/trustStats.ts",
+      "vercelFileDigest": "fa35877d4f49fd133af33e71771d07d6073467bd"
+    },
+    {
+      "path": "src/hooks/useReveal.ts",
+      "vercelFileDigest": "a4413f7175b4bf25f0667a40e4625894eb7bade6"
+    },
+    {
+      "path": "src/index.css",
+      "vercelFileDigest": "9c0e3dea6d3b0ab6e65783bd2031cb3941292cd8"
+    },
+    {
+      "path": "src/launch-polish.css",
+      "vercelFileDigest": "1449fe30d67e0223033ba82f5f9caed6b90e7d99"
+    },
+    {
+      "path": "src/main.tsx",
+      "vercelFileDigest": "7e07bb3722bc79f06bbe5a21c105b668c52ea205"
+    },
+    {
+      "path": "src/motion.css",
+      "vercelFileDigest": "bd18fe6ed7c6aec4d2ecfd8c6a183ef84e694608"
+    },
+    {
+      "path": "src/pages/About.tsx",
+      "vercelFileDigest": "64f5d869010e5ed4c0d54162c38a5307c4b3c9ff"
+    },
+    {
+      "path": "src/pages/ApplicationDetails.tsx",
+      "vercelFileDigest": "d39eefb8093bbd3b5a38149f1a634a9c6541503d"
+    },
+    {
+      "path": "src/pages/ApplicationsHub.tsx",
+      "vercelFileDigest": "61a7193e8027b305ad680383e13cd00eb83a4827"
+    },
+    {
+      "path": "src/pages/Calculators.tsx",
+      "vercelFileDigest": "b2976253126602d3dba4e1c728b0792d471968f5"
+    },
+    {
+      "path": "src/pages/Company.tsx",
+      "vercelFileDigest": "e1cbb3e51d49f43759ef4348b3379093e1385043"
+    },
+    {
+      "path": "src/pages/Contact.tsx",
+      "vercelFileDigest": "147cd803eb0b798558212e0b51938d6f0f0754a6"
+    },
+    {
+      "path": "src/pages/Home.tsx",
+      "vercelFileDigest": "b81ebbbb45fa4931e46460360b37048ef27d2ce8"
+    },
+    {
+      "path": "src/pages/Industries.tsx",
+      "vercelFileDigest": "ef29acd9d502423a37b451ee03ffef018b8021e0"
+    },
+    {
+      "path": "src/pages/MachineFinder.tsx",
+      "vercelFileDigest": "3e73cba994ac7e66efd3dde12c2c338536c515db"
+    },
+    {
+      "path": "src/pages/NotFound.tsx",
+      "vercelFileDigest": "5366207ae076ff58d9d68cf2c2301646c6470500"
+    },
+    {
+      "path": "src/pages/Operations.tsx",
+      "vercelFileDigest": "6a2e8b7fc1dd34b5928952f910ef547e0f55c1b8"
+    },
+    {
+      "path": "src/pages/Packages.tsx",
+      "vercelFileDigest": "a42aa6a4acee0ddb79662f17fc4608fa07d83e89"
+    },
+    {
+      "path": "src/pages/ProductDetails.tsx",
+      "vercelFileDigest": "5ed2b90d765b3c23b73f50d6ab076ac276019b1f"
+    },
+    {
+      "path": "src/pages/Products.tsx",
+      "vercelFileDigest": "277d3eb0727b8477119b0aa834175672230e1f80"
+    },
+    {
+      "path": "src/pages/ProductsBase.tsx",
+      "vercelFileDigest": "73db7c1b38896307a3de5dfa5d772824fe4c8250"
+    },
+    {
+      "path": "src/pages/Quality.tsx",
+      "vercelFileDigest": "e53bfaa1103ea063a928279c0406bc2f7b27943f"
+    },
+    {
+      "path": "src/pages/Quote.tsx",
+      "vercelFileDigest": "74fa76b3173bd17fc9c3bc8f7a03ed25c4c8a692"
+    },
+    {
+      "path": "src/pages/ResourceArticle.tsx",
+      "vercelFileDigest": "b7395ec4320ca2d89a01a12799e9bb15ae1cb90e"
+    },
+    {
+      "path": "src/pages/Resources.tsx",
+      "vercelFileDigest": "2351f901d5f2af7177deccb1bff6c35d5eff248c"
+    },
+    {
+      "path": "src/pages/SalesRental.tsx",
+      "vercelFileDigest": "edebb00862979b0b55204943cbf3e76bad336e36"
+    },
+    {
+      "path": "src/pages/Services.tsx",
+      "vercelFileDigest": "4d7f6b0c1c3ae15192dd44de82387193fbe465fe"
+    },
+    {
+      "path": "src/pages/SupportCentre.tsx",
+      "vercelFileDigest": "8a1847521970931df420f6f709cf14e6ae5b08db"
+    },
+    {
+      "path": "src/pages/TechnicalDeskHub.tsx",
+      "vercelFileDigest": "a0918b3747f8290129cb7ca4f367472de6b8ec04"
+    },
+    {
+      "path": "src/pages/TechnicalSheet.tsx",
+      "vercelFileDigest": "359b63a9cccd3f9caaca79da8187dffbf61d3793"
+    },
+    {
+      "path": "src/quality-audit.css",
+      "vercelFileDigest": "7ba2c902a7b667a0ca9e22dc8ee8496b4d0947d5"
+    },
+    {
+      "path": "src/site-design.css",
+      "vercelFileDigest": "d79c63460f358d606430f56b01344ef663b1aa69"
+    },
+    {
+      "path": "src/supplier-catalogue.css",
+      "vercelFileDigest": "fc59e1d8d2b9799d2cc62ce7192b6d004caba299"
+    },
+    {
+      "path": "src/types/index.ts",
+      "vercelFileDigest": "03e96402cb59bec1c55c3bae75d03af96c5c1f50"
+    },
+    {
+      "path": "tsconfig.app.json",
+      "vercelFileDigest": "1588e385f0f8011635eaafdee2488751cf66c797"
+    },
+    {
+      "path": "tsconfig.json",
+      "vercelFileDigest": "916168243c072245e89f349fb50e0d11696086fb"
+    },
+    {
+      "path": "tsconfig.node.json",
+      "vercelFileDigest": "fb643f4c15304b00d6826b6f41be23a9d0179321"
+    },
+    {
+      "path": "vercel.json",
+      "vercelFileDigest": "0d43f048eac162052f96568eeb58ea5f44a9ac96"
+    },
+    {
+      "path": "vite.config.ts",
+      "vercelFileDigest": "dcba3601aedc9d32d7607358f97d18938c01d569"
+    }
+  ]
+}
